@@ -1,0 +1,244 @@
+type: collection.insomnia.rest/5.0
+schema_version: "5.1"
+name: Treino
+meta:
+  id: wrk_3dd5b02d5bbf4fd991b56dc464724fdb
+  created: 1773158192553
+  modified: 1773165820657
+  description: ""
+collection:
+  - url: http://localhost:8080/produtos/1
+    name: GET By ID
+    meta:
+      id: req_f92798bb63ea458586c8f3984279918d
+      created: 1773158192561
+      modified: 1773175252778
+      isPrivate: false
+      description: ""
+      sortKey: -1773158830028
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/produtos
+    name: GETALL
+    meta:
+      id: req_dfa5da302b744ceaba88b0b5310be734
+      created: 1773158830128
+      modified: 1773174714650
+      isPrivate: false
+      description: ""
+      sortKey: -1773158830128
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/produtos
+    name: Insert Produto
+    meta:
+      id: req_67039d33fbc941f5ac4a77c3d729db95
+      created: 1773161692864
+      modified: 1773174271869
+      isPrivate: false
+      description: ""
+      sortKey: -1773161692864
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome": "Brinco",
+        	"notas": [1,2,3,4],
+        	"subproduto": [
+        	{
+        		"sub": "produto1"
+        	},
+        		{
+        			"sub": "produto2"
+        		}
+        	]
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/produtos/com-record
+    name: Insert Produto com Record
+    meta:
+      id: req_8eca25ff97bd4d28b44448eaac0014e5
+      created: 1773174162129
+      modified: 1773174431783
+      isPrivate: false
+      description: ""
+      sortKey: -1773174162129
+    method: POST
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome": "Brinco"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/produtos/1
+    name: "PUT "
+    meta:
+      id: req_4a9539fa9772404caf8d7b548f1e4550
+      created: 1773174401506
+      modified: 1773175118042
+      isPrivate: false
+      description: ""
+      sortKey: -1773174401506
+    method: PUT
+    body:
+      mimeType: application/json
+      text: |-
+        {
+        	"nome": "Hatsunimiko de Borracha"
+        }
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/produtos/1
+    name: DELETE by ID
+    meta:
+      id: req_6c85817788f247f1801bef16ced121d5
+      created: 1773174827647
+      modified: 1773175260564
+      isPrivate: false
+      description: ""
+      sortKey: -1773174827647
+    method: DELETE
+    headers:
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/produtos/filtro?nome=G10&fabricante=Honda&data=1998-01-01
+    name: Filtro By ID
+    meta:
+      id: req_fac0d4e32e324535bbd2e58dbc390c96
+      created: 1773175947601
+      modified: 1773176996469
+      isPrivate: false
+      description: ""
+      sortKey: -1773175947601
+    method: GET
+    headers:
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+  - url: http://localhost:8080/produtos/filtro/com-record?nome=G10&fabricante=Honda&data=1998-01-01
+    name: Filtro By ID com Request
+    meta:
+      id: req_c54e0d4b385040f7bc07400ad1e530c8
+      created: 1773177888401
+      modified: 1773177990879
+      isPrivate: false
+      description: ""
+      sortKey: -1773175387624
+    method: GET
+    body:
+      mimeType: application/json
+      text: ""
+    headers:
+      - name: Content-Type
+        value: application/json
+      - name: User-Agent
+        value: insomnia/12.4.0
+        description: ""
+        disabled: false
+    settings:
+      renderRequestBody: true
+      encodeUrl: true
+      followRedirects: global
+      cookies:
+        send: true
+        store: true
+      rebuildPath: true
+cookieJar:
+  name: Default Jar
+  meta:
+    id: jar_609f5baed63c78c87e85550dcfce10c6c3f06aff
+    created: 1773158192556
+    modified: 1773158192556
+environments:
+  name: Base Environment
+  meta:
+    id: env_609f5baed63c78c87e85550dcfce10c6c3f06aff
+    created: 1773158192555
+    modified: 1773158192555
+    isPrivate: false
